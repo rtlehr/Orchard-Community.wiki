@@ -1,4 +1,4 @@
-## Changes do not save when I make changes.
+## Changes do not save when I edit a content type.
 
 You most likely need to increase the **max_input_vars** to around 4000. You can do this in one of two ways,
 
