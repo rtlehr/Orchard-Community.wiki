@@ -1,0 +1,19 @@
+## Changes do not save when I make changes.
+
+You most likely need to increase the **max_input_vars** to around 4000. You can do this in one of two ways,
+
+1) Change the variable in php.ini file
+
+```
+max_input_vars = 4000
+
+```
+
+2) Create a .user.ini file in the Joomla root directory and add the code beloe
+
+```
+max_input_vars = 4000
+suhosin.post.max_vars = 4000
+suhosin.request.max_vars = 4000
+
+```
