@@ -36,17 +36,7 @@ You need to create a hidden menu item for the User to User relationship.  Follow
 
 You need to create a hidden menu item to allow the user to upload images to their gallery.  Follow the Directions below.
 
-1. If you do not have a **Hidden Menu** created, create one now
-
-    a. Go to **Menu > Manage > Add New Menu**
-
-    b. Type _"Hidden Menu"_ in the **Title**
-
-    c. Type _"Hidden Menu"_ in the **Menu Type**
-
-    d. Click **Save**
-
-2. Create a menu item in the **Hidden Menu**
+1. Create a menu item in the **Hidden Menu**
 
     a. Go to **Menu > Hidden Menu > Add New Menu Item**
 
