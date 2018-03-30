@@ -17,3 +17,7 @@ suhosin.post.max_vars = 4000
 suhosin.request.max_vars = 4000
 
 ```
+
+## HTML does not save when changing text in WSYWIG editor
+
+https://www.joomla-monster.com/documentation/joomla-tutorials/how-to-stop-joomla-editor-from-cleaning-some-html-elements
