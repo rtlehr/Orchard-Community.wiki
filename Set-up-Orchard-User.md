@@ -12,4 +12,8 @@ Be sure to select **Orchard User** instead of **User**
 
 https://www.seblod.com/resources/manuals/going-further/displaying-a-frontend-joomla-user-registration-form
 
+**IMPORTANT**
+
+"**Allow User Registration**" must be **enabled** in **User component > Options**. 
+
 
