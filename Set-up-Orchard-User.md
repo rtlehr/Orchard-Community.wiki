@@ -12,8 +12,28 @@ Be sure to select **Orchard User** instead of **User**
 
 https://www.seblod.com/resources/manuals/going-further/displaying-a-frontend-joomla-user-registration-form
 
-**IMPORTANT**
+## Set up user registration
 
-"**Allow User Registration**" must be **enabled** in **User component > Options**. 
+Go To **System** > **Global Configuration**
+
+Click on **Users**
+
+Set **Allow User Registration** to **Yes** 
+
+## Set up menus
+
+Go to **Menus** > **Main Menu** (or the menu of your choice)
+
+#New Registration Menu Item
+
+Click **New**
+
+Enter **"Register"** into **Menu Title** (or choose a title you would like)
+
+**Menu Item Type** > **SEBLOD 3.x** > **Form**
+
+**Content Type (Form)** choose **Orchard User**
+
+**Access** choose **Guest** (this will hide the Registration option when the user is logged in)
 
 
