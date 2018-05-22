@@ -24,7 +24,9 @@ Set **Allow User Registration** to **Yes**
 
 Go to **Menus** > **Main Menu** (or the menu of your choice)
 
-#New Registration Menu Item
+### New Registration Menu Item
+
+Allow a user to register on your site 
 
 Click **New**
 
@@ -35,5 +37,29 @@ Enter **"Register"** into **Menu Title** (or choose a title you would like)
 **Content Type (Form)** choose **Orchard User**
 
 **Access** choose **Guest** (this will hide the Registration option when the user is logged in)
+
+### Edit Profile
+
+Allow members to edit their profile
+
+Click **New**
+
+Enter **"Edit Profile"** into **Menu Title** (or choose a title you would like)
+
+**Menu Item Type** > **Users** > **Edit User Profile**
+
+**Access** choose **Registered** (this will hide the menu item users, not logged in)
+
+### View Profile
+
+Allow members to view their profile
+
+Click **New**
+
+Enter **"View Profile"** into **Menu Title** (or choose a title you would like)
+
+**Menu Item Type** > **Users** > **User Profile**
+
+**Access** choose **Registered** (this will hide the menu item users, not logged in)
 
 
